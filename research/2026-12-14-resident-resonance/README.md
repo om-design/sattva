@@ -55,7 +55,7 @@ Recorded 324,480 ingestions, 959,472 responses/trace updates, 15,057,216 posting
 | Rectangle | .0877 | 2448 / 4896 |
 | Pentagon | .0639 | 2268 / 4896 |
 
-Total no-response transitions 11,196 / 24,480 (45.7%). Own-well response at center .7071 because of frame encoding/normalization, zero at distance >=19. This shows correspondence to stored pixel positions, not motion understanding. Signatures remain unchanged. Only five resident wells were used; no direct performance comparison to earlier training engines is justified.
+Total no-response transitions 11,196 / 24,480 (45.7%). Own-well response at center .7071 because of frame encoding/normalization, zero at distance >=19. This shows correspondence to stored pixel positions, not motion understanding. All five planted signatures occupy only the first half of the paired-frame vector. The second frame contributes to normalization, but not the intersection; for these fixed-pixel-count translations the core cannot distinguish different next movements from the same previous frame. This is a direct consequence of the representation, not a learned relationship. Signatures remain unchanged. Only five resident wells were used; no direct performance comparison to earlier training engines is justified.
 
 ## Next developmental questions (open; no training authorized here)
 
@@ -75,3 +75,5 @@ These SHA-256 digests identify the original local research archives reviewed at 
 | SATTVA-resonance-geometry.zip | 28c51d921cdd12cef9971ee98fe06eebdce21f1cedd7288534beb7f92374fc42 |
 
 The original core archive's internal manifest was verified. This checkpoint does not alter the pre-existing engines or their claims and does not publish the proprietary engine. It is a record of the distinct December experimental lineages.
+
+The published `core.py`, `test_core.py` and `demo.py` were fetched and matched against the original archive's Git blob hashes. The four existing software tests were also rerun on a temporary extracted copy and passed. This verification did not advance developmental training. Full numerical benchmark and geometric replay archives (including raw traces, input fixture and saved states) remain separate local research artifacts; the published checkpoint summarizes them.
