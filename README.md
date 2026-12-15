@@ -56,3 +56,7 @@ The actual advanced engine is proprietary. Contact us for access. Training, myel
 
 This is early-stage and experimental; everything here is subject to change as the theory and simulations get sharper.
 
+
+## December 2026 research checkpoint
+
+[Resident resonance core 0.1 and developmental record](research/2026-12-14-resident-resonance/README.md) documents the hardware-independent research prototype, its verified source and tests, numerical economy benchmarks, geometric replay, conceptual-change provenance, and open architectural questions. This is a separate experimental lineage, not a release or verification of the proprietary advanced engine. Development is paused at this checkpoint.
