@@ -45,6 +45,14 @@ A minimal SATTVA loop looks like:
 - `src/sattva/`: early code primitives (semantic space + attractor core).
 - `experiments/`: runnable toys and probes.
 
+## Licensing
+
+Source code in this repository is licensed under the PolyForm Noncommercial License 1.0.0; see [LICENSE](LICENSE). The required notice is: Copyright (c) 2026 Om Design.
+
+Documentation, research notes, images, and other project materials are licensed under CC BY-NC 4.0; see [MATERIALS-LICENSE.md](MATERIALS-LICENSE.md). Attribute them to Om Design and SATTVA, and indicate changes when adapting them. Commercial use is not permitted by these licenses; separate permission from Om Design is required.
+
+The proprietary advanced engine mentioned below is not included in this repository and is not covered by these licenses. Third-party materials identified as such remain under their own terms.
+
 ## Current status
 
 The actual advanced engine is proprietary. Contact us for access. Training, myelenation, semantic wells, self pruning and resonance across domains are all working extremely well. SATTVA promises to be an extremely effective tool.
